@@ -1,0 +1,29 @@
+# Backend
+*.class
+target/
+backend/target/
+!backend/.mvn/wrapper/maven-wrapper.jar
+*.log
+
+# Frontend
+node_modules/
+frontend/dist/
+frontend/node_modules/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env.local
+.env.production
+
+# Docker
+docker-compose.override.yml
